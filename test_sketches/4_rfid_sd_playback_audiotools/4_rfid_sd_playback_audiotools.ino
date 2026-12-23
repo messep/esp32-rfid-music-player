@@ -1,3 +1,6 @@
+// Test: RFID card ("disk") plays an MP3 from the SD card
+// Libraries: audio-tools 1.2.6, libhelix 0.9.4, MFRC522 1.0.3
+
 #include "AudioTools.h"
 #include "AudioTools/AudioCodecs/CodecMP3Helix.h"   
 #include <SPI.h>

@@ -1,7 +1,5 @@
 # ESP32 RFID Disk Player: Build Notes
 
-Nov 1, 2026 · @Someone
-
 ## What it does
 
 An ESP32 that plays a song from an SD card when a registered RFID card sits on the reader, and acts as a Bluetooth speaker when no card is there. It worked as a prototype.

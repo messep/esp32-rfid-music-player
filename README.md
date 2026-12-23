@@ -29,7 +29,7 @@ Switching modes restarts the board, which takes a few seconds. A song always sta
 
 ## Wiring
 
-![Wiring diagram](wiring_diagram.png)
+![Wiring diagram](wiring-diagram-labelled.png)
 
 All modules share one ground.
 
@@ -54,6 +54,8 @@ All modules share one ground.
 | | B | GPIO 17 |
 | | Common | GND |
 | | Button | GPIO 4 and GND |
+
+On some boards, GPIO 16 and 17 are labelled RX2 and TX2.
 
 **Capacitors**
 - 470 µF between the amplifier's VIN and GND
@@ -109,3 +111,7 @@ Sketches 2 and 3 also need ESP32-audioI2S 3.0.12.
 | False "Disk removed" messages | 500 ms timeout and a second read attempt |
 | "Sketch too big" | Selected the Huge APP partition scheme |
 | Crash on some MP3s (ESP32-audioI2S) | Removed the embedded cover art |
+
+## Build notes
+
+Problems, fixes and ideas for improvements: [docs/build-notes.md](docs/build-notes.md)
